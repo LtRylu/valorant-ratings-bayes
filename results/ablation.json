@@ -1,0 +1,272 @@
+[
+  {
+    "slice": "test_all",
+    "n": 106,
+    "model": "constant",
+    "log_loss": 0.6931471805599453,
+    "brier": 0.25,
+    "accuracy": 0.5,
+    "ece": 0.0
+  },
+  {
+    "slice": "test_all",
+    "n": 106,
+    "model": "winrate",
+    "log_loss": 0.6762510910213039,
+    "brier": 0.2415373663347915,
+    "accuracy": 0.6037735849056604,
+    "ece": 0.045852761140983515
+  },
+  {
+    "slice": "test_all",
+    "n": 106,
+    "model": "elo",
+    "log_loss": 0.6812404241469957,
+    "brier": 0.24151666433379418,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.09189129748692473
+  },
+  {
+    "slice": "test_all",
+    "n": 106,
+    "model": "flat_bt",
+    "log_loss": 0.7079007198037428,
+    "brier": 0.2538162171840668,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.0914616863120277
+  },
+  {
+    "slice": "test_all",
+    "n": 106,
+    "model": "hier_map",
+    "log_loss": 0.7064880858924016,
+    "brier": 0.2532741129398346,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.09867882292787983
+  },
+  {
+    "slice": "test_all",
+    "n": 106,
+    "model": "hier_full",
+    "log_loss": 0.7079971423602331,
+    "brier": 0.2536288797855377,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.11445086083884509
+  },
+  {
+    "slice": "test_within_region",
+    "n": 106,
+    "model": "constant",
+    "log_loss": 0.6931471805599453,
+    "brier": 0.25,
+    "accuracy": 0.5,
+    "ece": 0.0
+  },
+  {
+    "slice": "test_within_region",
+    "n": 106,
+    "model": "winrate",
+    "log_loss": 0.6762510910213039,
+    "brier": 0.2415373663347915,
+    "accuracy": 0.6037735849056604,
+    "ece": 0.045852761140983515
+  },
+  {
+    "slice": "test_within_region",
+    "n": 106,
+    "model": "elo",
+    "log_loss": 0.6812404241469957,
+    "brier": 0.24151666433379418,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.09189129748692473
+  },
+  {
+    "slice": "test_within_region",
+    "n": 106,
+    "model": "flat_bt",
+    "log_loss": 0.7079007198037428,
+    "brier": 0.2538162171840668,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.0914616863120277
+  },
+  {
+    "slice": "test_within_region",
+    "n": 106,
+    "model": "hier_map",
+    "log_loss": 0.7064880858924016,
+    "brier": 0.2532741129398346,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.09867882292787983
+  },
+  {
+    "slice": "test_within_region",
+    "n": 106,
+    "model": "hier_full",
+    "log_loss": 0.7079971423602331,
+    "brier": 0.2536288797855377,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.11445086083884509
+  },
+  {
+    "slice": "test_VCT_Regional",
+    "n": 106,
+    "model": "constant",
+    "log_loss": 0.6931471805599453,
+    "brier": 0.25,
+    "accuracy": 0.5,
+    "ece": 0.0
+  },
+  {
+    "slice": "test_VCT_Regional",
+    "n": 106,
+    "model": "winrate",
+    "log_loss": 0.6762510910213039,
+    "brier": 0.2415373663347915,
+    "accuracy": 0.6037735849056604,
+    "ece": 0.045852761140983515
+  },
+  {
+    "slice": "test_VCT_Regional",
+    "n": 106,
+    "model": "elo",
+    "log_loss": 0.6812404241469957,
+    "brier": 0.24151666433379418,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.09189129748692473
+  },
+  {
+    "slice": "test_VCT_Regional",
+    "n": 106,
+    "model": "flat_bt",
+    "log_loss": 0.7079007198037428,
+    "brier": 0.2538162171840668,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.0914616863120277
+  },
+  {
+    "slice": "test_VCT_Regional",
+    "n": 106,
+    "model": "hier_map",
+    "log_loss": 0.7064880858924016,
+    "brier": 0.2532741129398346,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.09867882292787983
+  },
+  {
+    "slice": "test_VCT_Regional",
+    "n": 106,
+    "model": "hier_full",
+    "log_loss": 0.7079971423602331,
+    "brier": 0.2536288797855377,
+    "accuracy": 0.5849056603773585,
+    "ece": 0.11445086083884509
+  },
+  {
+    "slice": "train_cross_regional",
+    "n": 86,
+    "model": "constant",
+    "log_loss": 0.6931471805599454,
+    "brier": 0.25,
+    "accuracy": 0.43023255813953487,
+    "ece": 0.06976744186046513
+  },
+  {
+    "slice": "train_cross_regional",
+    "n": 86,
+    "model": "winrate",
+    "log_loss": 0.6458638178686614,
+    "brier": 0.2267472277171285,
+    "accuracy": 0.627906976744186,
+    "ece": 0.10273839554853123
+  },
+  {
+    "slice": "train_cross_regional",
+    "n": 86,
+    "model": "elo",
+    "log_loss": 0.6399368029354395,
+    "brier": 0.22406923708965956,
+    "accuracy": 0.6395348837209303,
+    "ece": 0.09188725973099302
+  },
+  {
+    "slice": "train_cross_regional",
+    "n": 86,
+    "model": "flat_bt",
+    "log_loss": 0.527260804595765,
+    "brier": 0.17366212606430054,
+    "accuracy": 0.7558139534883721,
+    "ece": 0.12578929492900537
+  },
+  {
+    "slice": "train_cross_regional",
+    "n": 86,
+    "model": "hier_map",
+    "log_loss": 0.516349539918546,
+    "brier": 0.1690511703491211,
+    "accuracy": 0.7674418604651163,
+    "ece": 0.14020251794609911
+  },
+  {
+    "slice": "train_cross_regional",
+    "n": 86,
+    "model": "hier_full",
+    "log_loss": 0.5052661362577978,
+    "brier": 0.1646786779165268,
+    "accuracy": 0.7558139534883721,
+    "ece": 0.11373220869275028
+  },
+  {
+    "slice": "train_VCT_Intl",
+    "n": 99,
+    "model": "constant",
+    "log_loss": 0.6931471805599453,
+    "brier": 0.25,
+    "accuracy": 0.40404040404040403,
+    "ece": 0.09595959595959597
+  },
+  {
+    "slice": "train_VCT_Intl",
+    "n": 99,
+    "model": "winrate",
+    "log_loss": 0.6507564428973884,
+    "brier": 0.22914006207367685,
+    "accuracy": 0.6161616161616161,
+    "ece": 0.1202913440950661
+  },
+  {
+    "slice": "train_VCT_Intl",
+    "n": 99,
+    "model": "elo",
+    "log_loss": 0.6390566603723568,
+    "brier": 0.22349382557133377,
+    "accuracy": 0.6565656565656566,
+    "ece": 0.1078682973699157
+  },
+  {
+    "slice": "train_VCT_Intl",
+    "n": 99,
+    "model": "flat_bt",
+    "log_loss": 0.5210830431679381,
+    "brier": 0.1705351322889328,
+    "accuracy": 0.7676767676767676,
+    "ece": 0.13308432321957867
+  },
+  {
+    "slice": "train_VCT_Intl",
+    "n": 99,
+    "model": "hier_map",
+    "log_loss": 0.510695397538259,
+    "brier": 0.16614045202732086,
+    "accuracy": 0.7777777777777778,
+    "ece": 0.14561770856380463
+  },
+  {
+    "slice": "train_VCT_Intl",
+    "n": 99,
+    "model": "hier_full",
+    "log_loss": 0.5007370221654578,
+    "brier": 0.16216374933719635,
+    "accuracy": 0.7676767676767676,
+    "ece": 0.1331254511770576
+  }
+]
